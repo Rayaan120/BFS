@@ -33,7 +33,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-gradient-to-br from-gray-900 via-blue-900 to-cyan-900 text-white relative">
+    <footer className="bg-gradient-to-br from-slate-100 via-blue-100 to-cyan-100 text-white relative">
       <div className="max-w-7xl mx-auto px-6 py-16">
         <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-12">
           {/* Company Info */}
@@ -46,7 +46,7 @@ const Footer = () => {
               />
             </Link>
             
-            <p className="text-blue-200 mb-6 leading-relaxed max-w-md">
+             <p className="text-gray-600 mb-6 leading-relaxed max-w-md">
               Expert legal services, business documentation, and visa consultation. 
               Transforming complex legal processes into simple solutions since 2006.
             </p>
@@ -54,16 +54,16 @@ const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-center space-x-3">
                 <Phone className="h-4 w-4 text-cyan-400" />
-                <span className="text-blue-200">+971 58 951 4368
+                <span className="text-gray-600">+971 58 951 4368
 </span>
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="h-4 w-4 text-cyan-400" />
-                <span className="text-blue-200">info@businessfactoryservices.com</span>
+                <span className="text-gray-600">info@businessfactoryservices.com</span>
               </div>
               <div className="flex items-center space-x-3">
                 <MapPin className="h-4 w-4 text-cyan-400" />
-                <span className="text-blue-200">Suite M 07, Al Shraifi Center 01,
+                <span className="text-gray-600">Suite M 07, Al Shraifi Center 01,
 Zaa’beel Road, Dubai, UAE</span>
               </div>
             </div>
@@ -71,28 +71,30 @@ Zaa’beel Road, Dubai, UAE</span>
 
           {/* Links Sections */}
           {Object.entries(footerLinks).map(([title, links]) => (
-            <div key={title}>
-              <h3 className="text-lg font-semibold mb-4">{title}</h3>
-              <ul className="space-y-3">
-                {links.map((link) => (
-                  <li key={link.name}>
-                    <Link
-                      to={link.path}
-                      className="text-blue-200 hover:text-cyan-300 transition-colors duration-200 text-sm"
-                    >
-                      {link.name}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+  <div key={title}>
+    <h3 className="text-lg font-semibold mb-4 text-black">{title}</h3>
+    <ul className="space-y-3">
+      {links.map((link) => (
+        <li key={link.name}>
+          <Link
+            to={link.path}
+            className="text-gray-600 hover:text-blue-600 transition-colors duration-200 text-sm"
+          >
+            {link.name}
+          </Link>
+        </li>
+      ))}
+    </ul>
+  </div>
+))}
+
+          
         </div>
 
         {/* Bottom Section */}
         <div className="border-t border-blue-800 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <div className="text-blue-200 text-sm">
+               <div className="text-gray-600 text-sm">
               © 2025 BFS Legal. All rights reserved.
             </div>
             
@@ -102,8 +104,7 @@ Zaa’beel Road, Dubai, UAE</span>
                   key={index}
                   href={social.href}
                   whileHover={{ scale: 1.1, y: -2 }}
-                  className={`text-blue-300 ${social.color} transition-colors duration-200`}
-                >
+                   className={`text-gray-500 ${social.color} transition-colors duration-200`}>
                   <social.icon className="h-5 w-5" />
                 </motion.a>
               ))}

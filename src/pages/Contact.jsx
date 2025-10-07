@@ -5,6 +5,17 @@ import emailjs from '@emailjs/browser';
 import { FaWhatsapp } from 'react-icons/fa';
 
 const Contact = () => {
+  // Chatbase bot loader
+  useEffect(() => {
+    if (document.getElementById("BCtbFD6-ddUfpo4BMU8U7")) return;
+
+    const script = document.createElement("script");
+    script.src = "https://www.chatbase.co/embed.min.js";
+    script.id = "BCtbFD6-ddUfpo4BMU8U7"; // Replace with your actual bot ID if needed
+    script.defer = true;
+    document.body.appendChild(script);
+  }, []);
+
   const [formData, setFormData] = useState({
     name: '',
     email: '',
